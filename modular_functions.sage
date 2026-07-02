@@ -12,10 +12,6 @@ def eta_qexp(n = 1, prec = PRECISION):
 
     return q**(n/24)*(qexp_eta(ZZ[['l']], ceil(prec / n))(q**n))
     
-#useless atm
-def weber_f(n = 1, prec = PRECISION):
-
-    return eta_qexp(n, prec)**2/(eta_qexp(n/2, prec)*eta_qexp(2*n, prec))
 
 def x_6(n = 1, prec = PRECISION):
     

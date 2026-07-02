@@ -8,7 +8,6 @@ Pol_R.<X,Y,Z> = R[]
 m = 6**3*(1- 1/4)*(1- 1/9)
 # delta is a cusp for over SL, so it takes care of all the possible poles in the different cusps of our modular function
 # all maier modular hauptmoduln have a single pole at 0 a single zero at inf
-# all of our hauptmoduln exp
 # this is an upper bound on the weight that we need to check it is exactly degree x_6 to j and we know that x_6 has a simple pole
 weight = 24
 
