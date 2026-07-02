@@ -12,7 +12,6 @@ def eta_qexp(n = 1, prec = PRECISION):
 
     return q**(n/24)*(qexp_eta(ZZ[['l']], ceil(prec / n))(q**n))
     
-
 def x_6(n = 1, prec = PRECISION):
     
     return eta_qexp(2*n, prec)*eta_qexp(3*n, prec)**3/(eta_qexp(1*n, prec)*eta_qexp(6*n, prec)**3)
