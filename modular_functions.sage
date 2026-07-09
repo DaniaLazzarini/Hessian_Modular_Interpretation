@@ -6,8 +6,6 @@ PRECISION = 10
 
 R.<q> = PuiseuxSeriesRing(QQ)
 
-Pol_R.<X,Y,Z> = R[]
-
 def eta_qexp(n = 1, prec = PRECISION):
 
     return q**(n/24)*(qexp_eta(ZZ[['l']], ceil(prec / n))(q**n))

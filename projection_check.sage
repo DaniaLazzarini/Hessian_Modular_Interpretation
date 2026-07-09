@@ -30,6 +30,7 @@ def pi(k):
     return 4*Y**2 - k*Z**2, 4*Z**2
 
 #
+# index:
 # 0 ---> EC homomorphism l
 # 1 ---> l_x nice reduction component
 # 2 ---> l_y nice reduction component
@@ -51,7 +52,7 @@ def phi_2_scalar_2(k, index = 0):
     if index == 3: return  64*X*(X - 2*k*Z)**3, Z*(4*X + k*Z)**3
 
 
-M3_set = [[x_6, s_6], [lambda_3, s_3], [x_6181, s_2], [gamma_2, j]]
+m3_set = [[x_6, s_6], [lambda_3, s_3], [x_6181, s_2], [gamma_2, j]]
 pi_k_set = [[y_6, s_6, 4], [y_6241, s_3, -108], [y_6181, s_2, 256], [gamma_3, j, -6912]]
 phi_sqrtm3_psi_x_set = [[x_6, lambda_3, 4], [x_6181, gamma_2, 256]]
 phi_sqrtm3_psi_y_set = [[y_6, y_6241, 4], [y_6181, gamma_3, 256]]
@@ -62,7 +63,7 @@ phi_2_scalar_2_xxx_set = [[s_6, s_2, 4], [s_3, j, -108]]
 
 
 print("M_3 projection test:")
-print([delta(1, precision)**weight*(x[1](1, precision)- M_3()[0](x[0](1, precision),1,1)/M_3()[1](x[0](1, precision),1,1)) for x in M3_set])
+print([delta(1, precision)**weight*(x[1](1, precision)- M_3()[0](x[0](1, precision),1,1)/M_3()[1](x[0](1, precision),1,1)) for x in m3_set])
 print("pi_k projection test:")
 print([delta(1, precision)**weight*(x[1](1, precision)- pi(x[2])[0](1,x[0](1, precision),1)/pi(x[2])[1](1,x[0](1, precision),1)) for x in pi_k_set])
 print("phi_sqrtm3_psi_k,x projection test:")
