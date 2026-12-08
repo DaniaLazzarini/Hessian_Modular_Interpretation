@@ -1,5 +1,3 @@
-// CHECK FOR PROP 3.5
-
 Q<i> := CyclotomicField(6);
 
 u:= i/2;
@@ -28,8 +26,6 @@ difference := Phi_of_f - W_of_Phi;
 print difference; 
 
 //////////////////////////////////////////////////////
-
-//CHECK FOR PROP 3.4
 
 C<A,B,v> := PolynomialRing(Rationals(),3);
 U<A,B,v> := FieldOfFractions(C);
